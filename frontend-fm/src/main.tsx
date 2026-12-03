@@ -3,7 +3,9 @@ import { createRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.tsx'
 
-createRoot(document.getElementById('root')!).render(
+let rootElementId = 'root'
+
+createRoot(document.getElementById(rootElementId)!).render(
   <StrictMode>
     <App />
   </StrictMode>,
