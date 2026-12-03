@@ -1,5 +1,11 @@
 # FemtoManage
 
+[![CI/CD](https://github.com/delimanchev/femto-manage/actions/workflows/ci-cd.yml/badge.svg?branch=main)](https://github.com/delimanchev/femto-manage/actions/workflows/ci-cd.yml)
+
+Nameščena aplikacija: <https://femto-manage-frontend.onrender.com>
+
+Brezplačni Render servisi po neaktivnosti zaspijo, zato prvi obisk lahko traja okoli minute.
+
 Za lokalni zagon z Docker Compose:
 
 1. Kopiraj `.env.example` v `.env` in vnesi Supabase povezovalne podatke.
@@ -32,3 +38,16 @@ Besedilni vnos in strežniška konfiguracija AI sta opisana v [navodilih za US-0
 Deljenje posnetkov in preklic dostopa sta opisana v [navodilih za US-07](docs/16-deljenje-povzetkov.md).
 
 Registracija in API sta opisana v [navodilih za avtentikacijo](docs/08-avtentikacija.md).
+
+## CI/CD cevovod
+
+Cevovod [`.github/workflows/ci-cd.yml`](.github/workflows/ci-cd.yml) se zažene ob vsakem pull requestu v `main` in ob vsakem pushu na `main`.
+
+1. **lint** preveri frontend z ESLint (`frontend-fm/eslint.config.js`) in backend s Checkstyle (`backend-fm/config/checkstyle.xml`).
+2. **build** zgradi frontend (`dist/`) in backend (`.jar`) ter ju shrani kot artefakt `application-build`. Odvisnosti npm in Maven so predpomnjene. Ob pushu na `main` iz artefaktov zgradi produkcijski Docker sliki in ju objavi v GitHub Container Registry.
+3. **test** zažene backend teste z JaCoCo pokritostjo in Playwright teste frontenda. Poročila shrani kot artefakt `test-and-coverage-reports`.
+4. **deploy** se izvede samo ob pushu na `main` in samo, če so `lint`, `build` in `test` uspešni. Teče v okolju `production`, prenese artefakt iz joba `build` in prek Render deploy hookov (GitHub Secrets) namesti sliki z oznako commita. Aplikacije ne gradi ponovno.
+
+Veja `main` je zaščitena: spremembe gredo samo prek pull requesta, `lint`, `build` in `test` pa so obvezna preverjanja.
+
+Na Renderju frontend teče na Nginxu, ki zahteve `/api` posreduje backendu na naslovu iz okoljske spremenljivke `BACKEND_URL`. Backend se poveže na Supabase PostgreSQL prek spremenljivk `SPRING_DATASOURCE_*`.
