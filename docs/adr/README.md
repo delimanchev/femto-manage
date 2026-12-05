@@ -21,5 +21,6 @@ Ko se sprejeta odločitev spremeni ali dopolni, obstoječega ADR ne spreminjamo.
 | 009 | [Struktura repozitorija za aplikacijske komponente](009-ADR-struktura-repozitorija.md) |
 | 010 | [Supabase kot zunanja podatkovna baza](010-ADR-zunanja-baza-supabase.md) |
 | 011 | [Besedilni osnutki aktivnosti z OpenAI](011-ADR-besedilni-osnutki-openai.md), dopolnjuje 006 |
+| 012 | [Lastne kategorije in dnevni cilji v tabeli category](012-ADR-lastne-kategorije-v-tabeli-category.md), dopolnjuje 002 |
 
 Odločitev 006 obravnava osnutke dnevnih besedilnih povzetkov. Obstoječe specifikacije besedilnega vnosa aktivnosti opisujejo drugo uporabo AI in same po sebi ne določajo obsega te odločitve.

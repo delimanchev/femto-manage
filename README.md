@@ -39,6 +39,8 @@ Deljenje posnetkov in preklic dostopa sta opisana v [navodilih za US-07](docs/16
 
 Registracija in API sta opisana v [navodilih za avtentikacijo](docs/08-avtentikacija.md).
 
+Lastne kategorije in dnevni cilji so opisani v [navodilih za US-16](docs/17-lastne-kategorije.md).
+
 ## CI/CD cevovod
 
 Cevovod [`.github/workflows/ci-cd.yml`](.github/workflows/ci-cd.yml) se zažene ob vsakem pull requestu v `main` in ob vsakem pushu na `main`.
@@ -51,3 +53,27 @@ Cevovod [`.github/workflows/ci-cd.yml`](.github/workflows/ci-cd.yml) se zažene 
 Veja `main` je zaščitena: spremembe gredo samo prek pull requesta, `lint`, `build` in `test` pa so obvezna preverjanja.
 
 Na Renderju frontend teče na Nginxu, ki zahteve `/api` posreduje backendu na naslovu iz okoljske spremenljivke `BACKEND_URL`. Backend se poveže na Supabase PostgreSQL prek spremenljivk `SPRING_DATASOURCE_*`.
+
+## Agentno programiranje
+
+Projekt je pripravljen za delo s kodirnim agentom **Claude Code**. Namestitev in zagon v korenu repozitorija:
+
+```sh
+npm install -g @anthropic-ai/claude-code
+claude
+```
+
+Ob prvem zagonu Claude Code vpraša za odobritev projektnega MCP strežnika iz `.mcp.json`. Stanje preveriš z `claude mcp list` ali z ukazom `/mcp` v seji. Novo funkcionalnost začneš na primer z `/specifikacijski-tok US-16`.
+
+| Datoteka | Namen |
+|---|---|
+| [`AGENTS.md`](AGENTS.md) | glavna navodila: ukazi, struktura, dokumentacija, konvencije, preverjanja, prepovedane datoteke, varnost |
+| [`CLAUDE.md`](CLAUDE.md) | uvozi `AGENTS.md` za Claude Code |
+| [`.claude/settings.json`](.claude/settings.json) | dovoljenja (zavrnjen dostop do `.env`, nevarni ukazi), potrditve za workflowe in migracije, hook za ESLint |
+| [`.claude/hooks/lint-changed-file.mjs`](.claude/hooks/lint-changed-file.mjs) | po urejanju `.ts`/`.tsx` zažene ESLint na spremenjeni datoteki |
+| [`.claude/skills/`](.claude/skills/) | skilli `dodaj-api-koncno-tocko`, `pisanje-adr` in `specifikacijski-tok` |
+| [`.mcp.json`](.mcp.json) | Playwright MCP za preverjanje aplikacije v brskalniku |
+| [`docs/specs/`](docs/specs/) | specifikacije funkcionalnosti (`spec.md`, `plan.md`, `tasks.md`) |
+| [`docs/adr/`](docs/adr/) | arhitekturne odločitve |
+
+Osebne nastavitve sodijo v `.claude/settings.local.json`, ki ni v Gitu.

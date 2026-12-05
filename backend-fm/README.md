@@ -8,9 +8,9 @@ Koren je `si.um.feri.riris.backendfm`. `BackendFmApplication` ostaja v korenu, d
 
 | Paket | Odgovornost |
 |---|---|
-| `api/auth`, `api/activity`, `api/place`, `api/reflection`, `api/summary`, `api/admin` | HTTP kontrolerji, vhodni zahtevki in odgovori ustreznega sklopa |
+| `api/auth`, `api/activity`, `api/category`, `api/place`, `api/reflection`, `api/summary`, `api/admin` | HTTP kontrolerji, vhodni zahtevki in odgovori ustreznega sklopa |
 | `api/error` | Skupna oblika napak in obravnava izjem API-ja |
-| `engine/auth`, `engine/place`, `engine/activity`, `engine/reflection`, `engine/summary`, `engine/admin` | Storitve za poslovne operacije |
+| `engine/auth`, `engine/category`, `engine/place`, `engine/activity`, `engine/reflection`, `engine/summary`, `engine/admin` | Storitve za poslovne operacije |
 | `persistence/user`, `persistence/activity`, `persistence/place`, `persistence/category`, `persistence/reflection`, `persistence/summary` | JPA entitete in pripadajoči repozitoriji |
 | `config` | Spring konfiguracija in varnost |
 | `bootstrap` | Opravila ob zagonu, na primer začetni skrbnik |

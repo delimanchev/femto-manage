@@ -33,7 +33,7 @@ public class ActivityController {
     }
 
     @GetMapping("/categories")
-    List<Category> categories() { return categories.findByActiveTrueOrderByName(); }
+    List<Category> categories(Authentication auth) { return categories.findAccessible(owner(auth)); }
 
     @GetMapping("/activities")
     List<Activity> day(@RequestParam LocalDate date, @RequestParam String zone, Authentication auth) {

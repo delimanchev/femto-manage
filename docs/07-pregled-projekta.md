@@ -105,7 +105,7 @@ Preverjenih je vseh 17 zgodb iz [dokumenta uporabniških zgodb](05-uporabniske-z
 | US-13 – mentorski pregled povzetkov | Backend dostop je implementiran in testiran; celoten uporabniški zaslon za mentorski pregled v pregledani frontend strukturi ni potrjen. |
 | US-14 – dodelitev vloge mentorja | Backend je implementiran in testiran; uporabniški tok je predvsem API oziroma testno podprt. |
 | US-15 – upravljanje skupnih kategorij | Ni potrjeno kot implementirano; v pregledani kodi ni ločenega upravljalskega API-ja za skupne kategorije. |
-| US-16 – lastne kategorije in cilji | Ni potrjeno kot v celoti implementirano; frontend vsebuje vzorčno lokalno stanje, trajna backend podpora ni prisotna. |
+| US-16 – lastne kategorije in cilji | Ob pregledu ni bilo implementirano (samo vzorčno frontend stanje). **Dopolnitev:** implementirano po [specifikaciji 001](specs/001-lastne-kategorije-in-cilji/spec.md), glej [navodila](17-lastne-kategorije.md). |
 | US-17 – pregled doseganja ciljev | Ni potrjeno kot v celoti implementirano; prikaz ciljev obstaja kot frontend vzorec, povezava z dejanskimi podatki ni potrjena. |
 
 ## Obstoječe preverjanje
