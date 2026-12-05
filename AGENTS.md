@@ -93,6 +93,6 @@ Skrivnosti (gesla, ključi, tokeni) nikoli ne zapisuj v kodo, konfiguracijo ali 
 ## Git
 
 - Vsaka funkcionalnost na svoji veji `feat/kratko-ime`, v `main` samo prek PR. CI (lint, build, test) mora biti zelen.
-- Majhni zaključeni commiti (backend, nato frontend, nato dokumentacija). Sporočilo: `#N opis`, če je znana številka issue, sicer kratek opis v slovenščini.
+- Majhni zaključeni commiti (backend, nato frontend, nato dokumentacija). Sporočilo: `#N opis` samo za resnično številko GitHub issue (v forku `delimanchev/femto-manage` so issues izklopljeni). Oznaka zgodbe ni issue: piši `US-16 opis`, ne `#16`.
 - V commit samo spremembe naloge; nikoli `.env`. Push, PR in merge samo, kadar jih uporabnik naroči.
 - Ob predaji navedi vejo, commite, rezultate preverjanj in odprte točke.

@@ -14,7 +14,7 @@ Načrt: [plan.md](plan.md)
   - Izid: `GET /api/categories`, validacija aktivnosti in dnevni pregled uporabljajo `findAccessible(owner)`; predlogi in AI osnutki `findSharedActive()`.
   - Datoteke: `ActivityController`, `ActivityService`, `DailyJournalService`, `ContextSuggestionService`, `TextActivityDraftService`
   - Preverjanje: Checkstyle, `./mvnw test` (regresija obstoječih testov).
-- [ ] **T04 – API lastnih kategorij s testi**
+- [x] **T04 – API lastnih kategorij s testi**
   - Izid: `OwnCategoryService`, `OwnCategoryController` (`/api/own-categories`), `OwnCategoryTests` s testnimi primeri 1–7 iz načrta.
   - Datoteke: `engine/category/`, `api/category/`, `src/test/.../api/category/`
   - Preverjanje: Checkstyle, `./mvnw test`.
