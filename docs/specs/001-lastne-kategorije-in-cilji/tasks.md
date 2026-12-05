@@ -2,7 +2,7 @@
 
 Načrt: [plan.md](plan.md)
 
-- [ ] **T01 – ADR za shranjevanje lastnih kategorij**
+- [x] **T01 – ADR za shranjevanje lastnih kategorij**
   - Izid: `docs/adr/012-ADR-lastne-kategorije-v-tabeli-category.md`, vrstica v kazalu.
   - Datoteke: `docs/adr/`
   - Preverjanje: povezave v kazalu in ADR obstajajo.
