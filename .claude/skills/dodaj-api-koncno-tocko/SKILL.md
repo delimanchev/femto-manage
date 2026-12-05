@@ -66,7 +66,7 @@ HTTP funkcije dodaj v `frontend-fm/src/api/<sklop>.ts`. Uporabi obstoječo `requ
 ## 6. Preverjanje in dokumentacija
 
 ```sh
-cd backend-fm && ./mvnw -B org.apache.maven.plugins:maven-checkstyle-plugin:3.6.0:check -Dcheckstyle.config.location=config/checkstyle.xml && ./mvnw test
+cd backend-fm && bash ./mvnw -B org.apache.maven.plugins:maven-checkstyle-plugin:3.6.0:check -Dcheckstyle.config.location=config/checkstyle.xml && bash ./mvnw test
 ```
 
 Novo pot opiši v navodilih funkcionalnosti v `docs/` (metoda, pot, telo, odgovori) in posodobi tabelo paketov v `backend-fm/README.md`, če je nastal nov sklop.

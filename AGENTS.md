@@ -4,12 +4,12 @@ Spletna aplikacija za beleženje porabe časa: Spring Boot backend, React fronte
 
 ## Ukazi
 
-Backend (iz `backend-fm/`, Java 21, Maven wrapper):
+Backend (iz `backend-fm/`, Java 21, Maven wrapper; `mvnw` v Gitu nima pravice za izvajanje, zato ga kliči z `bash`):
 
 ```sh
-./mvnw test                      # vsi testi (H2, profil test)
-./mvnw -B package -DskipTests    # gradnja JAR
-./mvnw -B org.apache.maven.plugins:maven-checkstyle-plugin:3.6.0:check -Dcheckstyle.config.location=config/checkstyle.xml   # lint
+bash ./mvnw test                 # vsi testi (H2, profil test)
+bash ./mvnw -B package -DskipTests   # gradnja JAR
+bash ./mvnw -B org.apache.maven.plugins:maven-checkstyle-plugin:3.6.0:check -Dcheckstyle.config.location=config/checkstyle.xml   # lint
 ```
 
 Frontend (iz `frontend-fm/`, Node 22):
@@ -63,7 +63,7 @@ Podrobneje: `backend-fm/README.md`, `frontend-fm/src/components/README.md`.
 
 Agent mora pred commitom ali PR sam zagnati preverjanja za vsak spremenjen del:
 
-1. backend: Checkstyle lint in `./mvnw test`,
+1. backend: Checkstyle lint in `bash ./mvnw test`,
 2. frontend: `npm run lint` in `npm run build`, pri spremembi toka še `npm run test:e2e:isolated`.
 
 Napak ne prikrivaj z izklapljanjem pravil ali brisanjem testov. Če preverjanja ni mogoče zagnati, jasno napiši, kaj ostaja nepreverjeno.
