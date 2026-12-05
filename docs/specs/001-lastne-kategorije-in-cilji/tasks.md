@@ -30,7 +30,7 @@ Načrt: [plan.md](plan.md)
   - Izid: `tests/goals.spec.ts` (dodaj z napako, uredi, izbira pri aktivnosti, izbriši).
   - Datoteke: `frontend-fm/tests/`
   - Preverjanje: `npm run test:e2e:isolated`.
-- [ ] **T08 – Dokumentacija in ročno preverjanje**
+- [ ] **T08 – Dokumentacija in ročno preverjanje** (dokumentacija je narejena, ročni pregled s Playwright MCP še čaka)
   - Izid: navodila `docs/17-lastne-kategorije.md`, povezava v README, tabela paketov v `backend-fm/README.md`, posodobljen `docs/07-pregled-projekta.md`; ročni pregled toka s Playwright MCP.
   - Datoteke: `docs/`, `README.md`, `backend-fm/README.md`
   - Preverjanje: povezave obstajajo; tok deluje v brskalniku.

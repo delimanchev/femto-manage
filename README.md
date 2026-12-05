@@ -39,6 +39,8 @@ Deljenje posnetkov in preklic dostopa sta opisana v [navodilih za US-07](docs/16
 
 Registracija in API sta opisana v [navodilih za avtentikacijo](docs/08-avtentikacija.md).
 
+Lastne kategorije in dnevni cilji so opisani v [navodilih za US-16](docs/17-lastne-kategorije.md).
+
 ## CI/CD cevovod
 
 Cevovod [`.github/workflows/ci-cd.yml`](.github/workflows/ci-cd.yml) se zažene ob vsakem pull requestu v `main` in ob vsakem pushu na `main`.
