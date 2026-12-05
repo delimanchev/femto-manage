@@ -19,7 +19,8 @@ npm ci                     # namestitev
 npm run dev                # razvojni strežnik (Vite, proxy /api → localhost:8080)
 npm run lint               # ESLint
 npm run build              # TypeScript preverjanje + Vite gradnja
-npm run test:e2e:isolated  # Playwright testi z izoliranim H2 backendom
+npm run test:e2e:isolated  # Playwright testi z izoliranim H2 backendom; skripta kliče ./mvnw, zato lokalno prej
+                           # chmod +x ../backend-fm/mvnw in po testih chmod -x (CI to naredi sam)
 ```
 
 Celotna aplikacija (iz korena): `docker compose up --build` → frontend <http://localhost:5173>, backend <http://localhost:8080>. Potrebuje `.env` s Supabase podatki (glej `.env.example`).

@@ -26,7 +26,7 @@ Načrt: [plan.md](plan.md)
   - Izid: `components/goals/` (zaslon, hook, seznam, postavka, obrazec) z današnjim napredkom; `WorkspaceScreen` uporablja `GoalsScreen` in osveži izbiro kategorij.
   - Datoteke: `frontend-fm/src/components/goals/`, `frontend-fm/src/WorkspaceScreen.tsx`, `frontend-fm/src/components/README.md`
   - Preverjanje: `npm run lint`, `npm run build`.
-- [ ] **T07 – Playwright test toka**
+- [x] **T07 – Playwright test toka**
   - Izid: `tests/goals.spec.ts` (dodaj z napako, uredi, izbira pri aktivnosti, izbriši).
   - Datoteke: `frontend-fm/tests/`
   - Preverjanje: `npm run test:e2e:isolated`.
