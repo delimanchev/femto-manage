@@ -6,11 +6,11 @@ Načrt: [plan.md](plan.md)
   - Izid: `docs/adr/012-ADR-lastne-kategorije-v-tabeli-category.md`, vrstica v kazalu.
   - Datoteke: `docs/adr/`
   - Preverjanje: povezave v kazalu in ADR obstajajo.
-- [ ] **T02 – Migracija, entiteta in repozitorij**
+- [x] **T02 – Migracija, entiteta in repozitorij**
   - Izid: `V10__own_categories_and_goals.sql`; `Category` z `userId`, `dailyGoalMinutes`, `own`; poizvedbe `findAccessible`, `findSharedActive`, lastniške poizvedbe; odstranjena `findByActiveTrueOrderByName`.
   - Datoteke: `db/migration/common/`, `persistence/category/`
   - Preverjanje: `./mvnw -B package -DskipTests` (prevajalnik pokaže vse stare klice, ki jih reši T03).
-- [ ] **T03 – Omejitev obstoječih poizvedb na uporabnika**
+- [x] **T03 – Omejitev obstoječih poizvedb na uporabnika**
   - Izid: `GET /api/categories`, validacija aktivnosti in dnevni pregled uporabljajo `findAccessible(owner)`; predlogi in AI osnutki `findSharedActive()`.
   - Datoteke: `ActivityController`, `ActivityService`, `DailyJournalService`, `ContextSuggestionService`, `TextActivityDraftService`
   - Preverjanje: Checkstyle, `./mvnw test` (regresija obstoječih testov).

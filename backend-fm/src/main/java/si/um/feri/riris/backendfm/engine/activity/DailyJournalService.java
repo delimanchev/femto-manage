@@ -59,7 +59,7 @@ public class DailyJournalService {
                     place == null ? null : place.name, entry.startAt, entry.endAt,
                     segmentStart, segmentEnd, seconds / 60);
         }).toList();
-        List<CategoryTotal> totals = categories.findByActiveTrueOrderByName().stream()
+        List<CategoryTotal> totals = categories.findAccessible(owner).stream()
                 .map(category -> new CategoryTotal(category.id, category.code, category.name,
                         secondsByCategory.getOrDefault(category.id, 0L) / 60))
                 .toList();
