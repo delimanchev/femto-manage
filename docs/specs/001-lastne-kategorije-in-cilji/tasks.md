@@ -22,7 +22,7 @@ Načrt: [plan.md](plan.md)
   - Izid: `src/api/categories.ts`; `CategoryOption` z `own` in `dailyGoalMinutes`.
   - Datoteke: `frontend-fm/src/api/`
   - Preverjanje: `npm run lint`, `npm run build`.
-- [ ] **T06 – Zaslon »Cilji & kategorije«**
+- [x] **T06 – Zaslon »Cilji & kategorije«**
   - Izid: `components/goals/` (zaslon, hook, seznam, postavka, obrazec) z današnjim napredkom; `WorkspaceScreen` uporablja `GoalsScreen` in osveži izbiro kategorij.
   - Datoteke: `frontend-fm/src/components/goals/`, `frontend-fm/src/WorkspaceScreen.tsx`, `frontend-fm/src/components/README.md`
   - Preverjanje: `npm run lint`, `npm run build`.
