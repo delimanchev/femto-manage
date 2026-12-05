@@ -2,7 +2,7 @@
 
 - **Uporabniška zgodba:** US-16 – Upravljanje lastnih kategorij in ciljev ([docs/05-uporabniske-zgodbe.md](../../05-uporabniske-zgodbe.md))
 - **Funkcionalnost:** FR-15 [MVP] ([docs/02-funkcionalnosti-in-obseg.md](../../02-funkcionalnosti-in-obseg.md))
-- **Stanje:** osnutek za pregled
+- **Stanje:** potrjeno (cilji samo za lastne kategorije)
 
 ## Zgodba
 
@@ -63,4 +63,4 @@ Merila 1–4 so iz US-16, razčlenjena v preverljive trditve.
 
 - **Predpostavka:** podvojeno ime med lastnimi kategorijami ni prepovedano, ker zgodba tega ne zahteva.
 - **Predpostavka:** zgornja meja cilja je 1440 minut (en dan).
-- **Vprašanje za pregled:** ali naj uporabnik nastavi cilj tudi za skupne kategorije? Ta spec to izključuje, glej [plan.md](plan.md).
+- **Odločitev ob pregledu:** cilji so samo za lastne kategorije; skupne kategorije ostanejo brez cilja.

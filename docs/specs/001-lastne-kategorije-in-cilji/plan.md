@@ -1,6 +1,6 @@
 # Tehnični načrt: lastne kategorije in dnevni cilji
 
-Specifikacija: [spec.md](spec.md) · Zgodba: US-16
+Specifikacija: [spec.md](spec.md) · Zgodba: US-16 · Stanje: potrjeno, vključno z migracijo V10
 
 ## Obstoječe stanje
 
