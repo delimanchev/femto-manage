@@ -18,7 +18,7 @@ Načrt: [plan.md](plan.md)
   - Izid: `OwnCategoryService`, `OwnCategoryController` (`/api/own-categories`), `OwnCategoryTests` s testnimi primeri 1–7 iz načrta.
   - Datoteke: `engine/category/`, `api/category/`, `src/test/.../api/category/`
   - Preverjanje: Checkstyle, `./mvnw test`.
-- [ ] **T05 – Frontend API modul**
+- [x] **T05 – Frontend API modul**
   - Izid: `src/api/categories.ts`; `CategoryOption` z `own` in `dailyGoalMinutes`.
   - Datoteke: `frontend-fm/src/api/`
   - Preverjanje: `npm run lint`, `npm run build`.

@@ -1,4 +1,4 @@
-export type CategoryOption = { id: string; code: string; name: string; active: boolean }
+export type CategoryOption = { id: string; code: string; name: string; active: boolean; own: boolean; dailyGoalMinutes: number | null }
 export type PlaceOption = { id: string; name: string; latitude: number; longitude: number; radiusM: number }
 export type JournalActivity = { id: string; title: string; description?: string; startAt: string; endAt: string; categoryId: string; placeId?: string }
 export type ActivityDetails = JournalActivity & { categoryName: string; placeName?: string; source: string; status: string; createdAt: string; updatedAt: string }
