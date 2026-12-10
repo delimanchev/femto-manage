@@ -26,7 +26,7 @@ Pravila: ime 1–100 znakov (obrezano), cilj celo število 1–1440. Tuja, skupn
 - Lastna kategorija ima tehnično kodo `OWN-<uuid>`, ki je uporabnik ne vidi.
 - **Kategorije za uporabnika vedno beri prek `CategoryRepository.findAccessible(owner)`.** Splošna poizvedba vseh aktivnih kategorij je odstranjena, ker bi razkrila tuje kategorije.
 - AI besedilni vnos in kontekstni predlog uporabljata samo skupne kategorije (`findSharedActive()`).
-- Radar »Ravnovesje dneva« na domačem zaslonu prikazuje te kategorije in današnji delež cilja (US-17, [specifikacija 002](specs/002-pregled-doseganja-ciljev/spec.md)). Za 3 in več kategorij je radar, za 1–2 vrstice. Delež nad 100 % je izpisan, oblika pa omejena na 100 %. Povprečje šteje vsako kategorijo največ 100 %. Izračun je v `frontend-fm/src/components/goals/goalProgress.ts`.
+- Radar na domačem zaslonu še uporablja vzorčne podatke; povezava s cilji je US-17.
 
 ## Preverjanje
 

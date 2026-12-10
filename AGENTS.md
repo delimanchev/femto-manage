@@ -23,7 +23,7 @@ npm run test:e2e:isolated  # Playwright testi z izoliranim H2 backendom; skripta
                            # chmod +x ../backend-fm/mvnw in po testih chmod -x (CI to naredi sam)
 ```
 
-Celotna aplikacija (iz korena): `docker compose up --build` → frontend <http://localhost:5173>, backend <http://localhost:8080>. Potrebuje `.env` s Supabase podatki (glej `.env.example`). **Pozor:** uporablja produkcijsko Supabase bazo (omejitev 15 povezav skupaj z Renderjem, migracije se izvedejo tam). Za ročno preverjanje z agentom raje zaženi izoliran H2 backend (`support/BrowserTestApplication` na :8081, ukaz v `frontend-fm/scripts/run-isolated-e2e.mjs`) in Vite z `BACKEND_URL=http://127.0.0.1:8081`.
+Celotna aplikacija (iz korena): `docker compose up --build` → frontend <http://localhost:5173>, backend <http://localhost:8080>. Potrebuje `.env` s Supabase podatki (glej `.env.example`).
 
 ## Struktura
 
@@ -66,7 +66,6 @@ Agent mora pred commitom ali PR sam zagnati preverjanja za vsak spremenjen del:
 
 1. backend: Checkstyle lint in `bash ./mvnw test`,
 2. frontend: `npm run lint` in `npm run build`, pri spremembi toka še `npm run test:e2e:isolated`.
-3. pri spremembi videza: odpri posnetke zaslona v `frontend-fm/test-results/` (desktop in mobile) ali stran preveri s Playwright MCP. Zeleni testi ne zaznajo odrezanih ali prekrivajočih se elementov.
 
 Napak ne prikrivaj z izklapljanjem pravil ali brisanjem testov. Če preverjanja ni mogoče zagnati, jasno napiši, kaj ostaja nepreverjeno.
 

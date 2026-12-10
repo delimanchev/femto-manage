@@ -1,25 +1,27 @@
-import type { GoalProgress } from '../goalProgress'
+import type { OwnCategory } from '../../../api/categories'
 
 type CategoryGoalItemProps = {
-  progress: GoalProgress
+  category: OwnCategory
+  minutesToday: number
   color: string
   onEdit: () => void
   onDelete: () => void
 }
 
-export default function CategoryGoalItem({ progress, color, onEdit, onDelete }: CategoryGoalItemProps) {
+export default function CategoryGoalItem({ category, minutesToday, color, onEdit, onDelete }: CategoryGoalItemProps) {
+  const percent = Math.round(minutesToday / category.dailyGoalMinutes * 100)
   return (
-    <article className="panel goal" aria-label={progress.name}>
+    <article className="panel goal" aria-label={category.name}>
       <span className="cat">✳</span>
-      <b>{progress.name}<small>{progress.goalMinutes} min dnevno</small></b>
+      <b>{category.name}<small>{category.dailyGoalMinutes} min dnevno</small></b>
       <div className="progress">
-        {progress.minutes} / {progress.goalMinutes} min
-        <i><i style={{ width: `${Math.min(progress.percent, 100)}%`, background: color }} /></i>
+        {minutesToday} / {category.dailyGoalMinutes} min
+        <i><i style={{ width: `${Math.min(percent, 100)}%`, background: color }} /></i>
       </div>
-      <b>{progress.percent}%</b>
+      <b>{percent}%</b>
       <div className="row goal-actions">
-        <button className="outline" aria-label={`Uredi ${progress.name}`} onClick={onEdit}>Uredi</button>
-        <button className="danger" aria-label={`Izbriši ${progress.name}`} onClick={onDelete}>Izbriši</button>
+        <button className="outline" aria-label={`Uredi ${category.name}`} onClick={onEdit}>Uredi</button>
+        <button className="danger" aria-label={`Izbriši ${category.name}`} onClick={onDelete}>Izbriši</button>
       </div>
     </article>
   )
