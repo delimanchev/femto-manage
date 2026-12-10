@@ -2,7 +2,7 @@
 
 Načrt: [plan.md](plan.md)
 
-- [ ] **T01 – Skupni izračun deležev**
+- [x] **T01 – Skupni izračun deležev**
   - Izid: `goals/goalProgress.ts` (`goalProgress`, `averagePercent`); `CategoryGoalItem` uporablja isti izračun.
   - Datoteke: `frontend-fm/src/components/goals/`
   - Preverjanje: `npm run lint`, `npm run build`.
