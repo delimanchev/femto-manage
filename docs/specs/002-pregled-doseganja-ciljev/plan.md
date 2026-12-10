@@ -32,7 +32,7 @@ Brez sprememb.
 | `src/components/home/daily-balance/DailyBalance.tsx` (premik iz `home/`) | vedno `section.panel`; stanja: nalaganje, napaka s »Poskusi znova«, prazno stanje z gumbom »Nastavi kategorije in cilje«, prikaz; povprečje iz `averagePercent` |
 | `src/components/home/daily-balance/GoalRadar.tsx` (nov) | radar za N ≥ 3 kategorij: kot `2π·i/N`, polmer `min(percent, 100)`, oznaka »ime · N %« |
 | `src/components/home/daily-balance/GoalBars.tsx` (nov) | za 1–2 kategoriji vodoravne vrstice z deležem (radar bi bil izrojen) |
-| `src/WorkspaceScreen.tsx` | `<DailyBalance onViewGoals onSetUpGoals />` brez props `categories`; odstrani konstanto `cats` |
+| `src/WorkspaceScreen.tsx` | `<DailyBalance onViewGoals />` brez props `categories`; odstrani konstanto `cats`. Prazno stanje in »Vsi cilji« uporabljata isti `onViewGoals`, ker odpreta isti zaslon (popravek med implementacijo) |
 | `src/types.ts` | odstrani terko `Category` |
 | `src/components/README.md` | opis `home/daily-balance/` in skupne funkcije `goalProgress` |
 

@@ -6,7 +6,7 @@ Načrt: [plan.md](plan.md)
   - Izid: `goals/goalProgress.ts` (`goalProgress`, `averagePercent`); `CategoryGoalItem` uporablja isti izračun.
   - Datoteke: `frontend-fm/src/components/goals/`
   - Preverjanje: `npm run lint`, `npm run build`.
-- [ ] **T02 – Diagram na domačem zaslonu s pravimi podatki**
+- [x] **T02 – Diagram na domačem zaslonu s pravimi podatki**
   - Izid: `home/daily-balance/` (`DailyBalance`, `GoalRadar`, `GoalBars`) s stanji nalaganje, napaka, prazno, prikaz; `WorkspaceScreen` brez `cats`; `types.ts` brez terke `Category`.
   - Datoteke: `frontend-fm/src/components/home/`, `frontend-fm/src/WorkspaceScreen.tsx`, `frontend-fm/src/types.ts`, `frontend-fm/src/components/README.md`
   - Preverjanje: `npm run lint`, `npm run build`.
