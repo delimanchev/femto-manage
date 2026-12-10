@@ -40,6 +40,7 @@ Celotna aplikacija (iz korena): `docker compose up --build` → frontend <http:/
 | `frontend-fm/tests/` | Playwright testi (`*.spec.ts`) |
 | `docs/` | specifikacija, podatkovni model, navodila funkcionalnosti, `adr/`, `specs/` |
 | `.claude/skills/` | ponovljivi postopki za agenta |
+| `mcp-server/` | MCP strežnik (TypeScript), ki agentu odpre API backenda; glej `mcp-server/README.md` |
 
 Podrobneje: `backend-fm/README.md`, `frontend-fm/src/components/README.md`.
 
@@ -65,7 +66,8 @@ Podrobneje: `backend-fm/README.md`, `frontend-fm/src/components/README.md`.
 Agent mora pred commitom ali PR sam zagnati preverjanja za vsak spremenjen del:
 
 1. backend: Checkstyle lint in `bash ./mvnw test`,
-2. frontend: `npm run lint` in `npm run build`, pri spremembi toka še `npm run test:e2e:isolated`.
+2. frontend: `npm run lint` in `npm run build`, pri spremembi toka še `npm run test:e2e:isolated`,
+3. MCP strežnik (iz `mcp-server/`): `npm run lint` in `npm test`.
 
 Napak ne prikrivaj z izklapljanjem pravil ali brisanjem testov. Če preverjanja ni mogoče zagnati, jasno napiši, kaj ostaja nepreverjeno.
 
@@ -89,7 +91,10 @@ Skrivnosti (gesla, ključi, tokeni) nikoli ne zapisuj v kodo, konfiguracijo ali 
 
 ## MCP
 
-`.mcp.json` vsebuje Playwright MCP (`@playwright/mcp`) za ročno preverjanje toka v brskalniku na `http://localhost:5173`. Ne potrebuje tokenov.
+`.mcp.json` vsebuje:
+
+- **playwright** (`@playwright/mcp`) za ročno preverjanje toka v brskalniku na `http://localhost:5173`. Ne potrebuje tokenov.
+- **femto** (`mcp-server/`): orodja za branje in zapis kategorij, aktivnosti in napredka ciljev prek API-ja z ločenim računom agenta. Pred uporabo `npm ci && npm run build` v `mcp-server/`; poverilnice so v `mcp-server/.env` (ignoriran, agent ga ne bere). Pisalna orodja (`create_*`) kliči samo na izrecno zahtevo uporabnika, `confirmOverlap: true` samo po njegovi potrditvi.
 
 ## Git
 
