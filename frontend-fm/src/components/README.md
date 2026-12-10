@@ -8,7 +8,8 @@
 - `calendar/ActivityDetailsDialog`: pomične podrobnosti dejanske aktivnosti z nalaganjem in akcijo za urejanje; odpirajo se iz dostopnega bloka na časovnici.
 - `calendar/`: dnevna časovnica; `reflection/` upravlja zasebno refleksijo, `sharing/` pa predogled, seznam in preklic delitev. HTTP dostop je v `src/api/activities.ts` in `src/api/summaries.ts`.
 - `settings/`: zaslon nastavitev in enoten izbor teme.
-- `goals/`: zaslon »Cilji & kategorije« (US-16): `GoalsScreen` sestavlja hook `useOwnCategories` (lastne kategorije in današnji seštevki), obrazec `CategoryGoalForm` in seznam `category-list/`. HTTP dostop je v `src/api/categories.ts`.
+- `goals/`: zaslon »Cilji & kategorije« (US-16): `GoalsScreen` sestavlja hook `useOwnCategories` (lastne kategorije in današnji seštevki), obrazec `CategoryGoalForm` in seznam `category-list/`. HTTP dostop je v `src/api/categories.ts`. Izračun deležev `goals/goalProgress.ts` uporabljata tudi domači zaslon.
+- `home/daily-balance/`: kartica »Ravnovesje dneva« (US-17) z radarjem `GoalRadar` za 3 in več kategorij ter vrsticami `GoalBars` za 1–2; podatke dobi prek `useOwnCategories`.
 
 Sloge osnovnih komponent hranimo ob komponenti v datoteki `*.module.css`.
 Podatke in dejanja jim posredujemo prek props; navigacijo in stanje zaslona upravlja nadrejena komponenta.

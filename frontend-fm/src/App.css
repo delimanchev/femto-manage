@@ -18,3 +18,4 @@
 .home-cards{display:grid;gap:18px}
 .entry-modes{justify-content:flex-start;flex-wrap:wrap;margin-bottom:18px}
 .goal-actions{grid-column:1/-1;justify-content:flex-end}
+.grid svg.goal-radar{width:min(100%,500px)}
