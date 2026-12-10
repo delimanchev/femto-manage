@@ -6,9 +6,9 @@ import ActivityEntryScreen from './components/activity/ActivityEntryScreen';
 import { getActivities, getCategories, getPlaces, type ActivityDetails, type CategoryOption, type PlaceOption } from './api/activities';
 import { MapPin, CalendarDays, House, ChartNoAxesColumnIncreasing, Settings, LocateFixed } from 'lucide-react';
 import HomeGreeting from './components/home/HomeGreeting';
-import DailyBalance from './components/home/daily-balance/DailyBalance';
+import DailyBalance from './components/home/DailyBalance';
 import ActivityOverview from './components/home/ActivityOverview';
-import type { Activity as Event } from './types';
+import type { Activity as Event, Category } from './types';
 import type { User } from './api/auth';
 import PlaceRecognitionPanel from './components/place-recognition/PlaceRecognitionPanel';
 import { usePlaceRecognition } from './components/place-recognition/usePlaceRecognition';
@@ -16,6 +16,7 @@ import CalendarScreen from './components/calendar/CalendarScreen';
 import GoalsScreen from './components/goals/GoalsScreen';
 
 type Screen = 'home' | 'goals' | 'calendar' | 'locations' | 'settings' | 'event' | 'locationForm' | 'editActivity';
+const cats: Category[] = [['Delo', 240, 115], ['Gibanje', 60, 45], ['Osebna rast', 60, 25], ['Odnosi', 90, 30], ['Počitek', 120, 70], ['Ustvarjanje', 90, 20]];
 export default function WorkspaceScreen({ user, onLogout }: { user: User; onLogout: () => void }) { const [theme, setTheme] = useState<'light' | 'dark'>(() => localStorage.getItem('femto-theme') === 'dark' ? 'dark' : 'light'), [screen, S] = useState<Screen>('home'), [events, E] = useState<Event[]>([]), [categoryOptions, setCategoryOptions] = useState<CategoryOption[]>([]), [placeOptions, setPlaceOptions] = useState<PlaceOption[]>([]), [locations, L] = useState(['Domača pisarna', 'Mestni park', 'Kavarna Rožmarin']), [modal, M] = useState<Event | null>(null), [name, N] = useState(''), [toast, T] = useState(''); const notify = (s: string) => { T(s); setTimeout(() => T(''), 2000); }; const nav: [
     Screen,
     React.ReactNode,
@@ -59,7 +60,7 @@ export default function WorkspaceScreen({ user, onLogout }: { user: User; onLogo
                 <main className="content">{screen === 'home' && <>
                     <HomeGreeting name={user.email.split('@')[0]} date={new Date().toLocaleDateString("sl-SI", { weekday: "long", day: "numeric", month: "long", year: "numeric" })} onViewDay={() => S('calendar')} />
                     <div className="home-cards"><div className="grid">
-                        <DailyBalance onViewGoals={() => S('goals')} />
+                        <DailyBalance categories={cats} onViewGoals={() => S('goals')} />
                         <ActivityOverview activities={events} date={new Date().toLocaleDateString("sl-SI")} onViewTimeline={() => S('calendar')} />
                     </div>
                     <PlaceRecognitionPanel recognition={recognition} /></div>
