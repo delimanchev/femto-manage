@@ -14,7 +14,7 @@ Načrt: [plan.md](plan.md)
   - Izid: `tests/home-goals.spec.ts` s scenariji 1–5 iz načrta; `ui-fixes.spec.ts` in `goals.spec.ts` ostaneta zelena.
   - Datoteke: `frontend-fm/tests/`
   - Preverjanje: `npm run test:e2e:isolated`, backend `bash ./mvnw test` kot regresija.
-- [ ] **T04 – Dokumentacija in ročni pregled**
+- [x] **T04 – Dokumentacija in ročni pregled** (Playwright MCP 10. 12. 2026 na izoliranem H2: Učenje 150 %, Šport 50 %, Branje 0 %, povprečje 50 %; po spremembi cilja Šport na 30 min 100 % in povprečje 67 %)
   - Izid: posodobljeni `docs/17-lastne-kategorije.md` (radar), `docs/07-pregled-projekta.md` (US-17); ročni pregled domačega zaslona s Playwright MCP.
   - Datoteke: `docs/`
   - Preverjanje: povezave obstajajo; tok deluje v brskalniku.
