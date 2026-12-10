@@ -10,7 +10,7 @@ Načrt: [plan.md](plan.md)
   - Izid: `home/daily-balance/` (`DailyBalance`, `GoalRadar`, `GoalBars`) s stanji nalaganje, napaka, prazno, prikaz; `WorkspaceScreen` brez `cats`; `types.ts` brez terke `Category`.
   - Datoteke: `frontend-fm/src/components/home/`, `frontend-fm/src/WorkspaceScreen.tsx`, `frontend-fm/src/types.ts`, `frontend-fm/src/components/README.md`
   - Preverjanje: `npm run lint`, `npm run build`.
-- [ ] **T03 – Playwright test**
+- [x] **T03 – Playwright test**
   - Izid: `tests/home-goals.spec.ts` s scenariji 1–5 iz načrta; `ui-fixes.spec.ts` in `goals.spec.ts` ostaneta zelena.
   - Datoteke: `frontend-fm/tests/`
   - Preverjanje: `npm run test:e2e:isolated`, backend `bash ./mvnw test` kot regresija.

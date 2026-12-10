@@ -5,6 +5,8 @@ const CENTER_Y = 125;
 const RADIUS = 98;
 const LABEL_RADIUS = 120;
 const MAX_LABEL = 14;
+// Extra room around the 300×260 chart so side labels (up to ~16 characters) are not clipped.
+const VIEW_BOX = '-75 -20 450 290';
 
 const angle = (index: number, count: number) => -Math.PI / 2 + index * 2 * Math.PI / count;
 const point = (index: number, count: number, radius: number) =>
@@ -17,7 +19,7 @@ export default function GoalRadar({ progress }: { progress: GoalProgress[] }) {
     const achieved = progress.map((item, i) => point(i, count, RADIUS * Math.min(item.percent, 100) / 100)).join(' ');
 
     return (
-        <svg viewBox="0 0 300 260" role="img" aria-label="Doseganje dnevnih ciljev po kategorijah">
+        <svg className="goal-radar" viewBox={VIEW_BOX} role="img" aria-label="Doseganje dnevnih ciljev po kategorijah">
             <g fill="none" stroke="#e7e5dd">
                 {[.33, .66, 1].map(scale => <polygon key={scale} points={ring(scale)} />)}
                 {progress.map((item, i) => {

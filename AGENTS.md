@@ -66,6 +66,7 @@ Agent mora pred commitom ali PR sam zagnati preverjanja za vsak spremenjen del:
 
 1. backend: Checkstyle lint in `bash ./mvnw test`,
 2. frontend: `npm run lint` in `npm run build`, pri spremembi toka še `npm run test:e2e:isolated`.
+3. pri spremembi videza: odpri posnetke zaslona v `frontend-fm/test-results/` (desktop in mobile) ali stran preveri s Playwright MCP. Zeleni testi ne zaznajo odrezanih ali prekrivajočih se elementov.
 
 Napak ne prikrivaj z izklapljanjem pravil ali brisanjem testov. Če preverjanja ni mogoče zagnati, jasno napiši, kaj ostaja nepreverjeno.
 
