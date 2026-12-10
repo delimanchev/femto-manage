@@ -1,6 +1,6 @@
 # Tehnični načrt: pregled doseganja ciljev na domačem zaslonu
 
-Specifikacija: [spec.md](spec.md) · Zgodba: US-17 · Stanje: osnutek za pregled
+Specifikacija: [spec.md](spec.md) · Zgodba: US-17 · Stanje: potrjeno
 
 ## Obstoječe stanje
 

@@ -3,7 +3,7 @@
 - **Uporabniška zgodba:** US-17 – Pregled doseganja ciljev ([docs/05-uporabniske-zgodbe.md](../../05-uporabniske-zgodbe.md))
 - **Funkcionalnost:** FR-16 [MVP] ([docs/02-funkcionalnosti-in-obseg.md](../../02-funkcionalnosti-in-obseg.md))
 - **Odvisnost:** US-16 ([specifikacija 001](../001-lastne-kategorije-in-cilji/spec.md)), že implementirana
-- **Stanje:** osnutek za pregled
+- **Stanje:** potrjeno
 
 ## Zgodba
 
