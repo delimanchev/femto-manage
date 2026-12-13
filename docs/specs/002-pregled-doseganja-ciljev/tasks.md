@@ -14,7 +14,7 @@ Načrt: [plan.md](plan.md)
   - Izid: `home-goals.spec.ts` s petimi scenariji iz načrta; pregledani posnetki v svetli in temni temi.
   - Datoteke: `frontend-fm/tests/`
   - Preverjanje: `npm run test:e2e:isolated`.
-- [ ] **T04 – Dokumentacija in navodila agentu**
+- [x] **T04 – Dokumentacija in navodila agentu**
   - Izid: navodila funkcionalnosti, stanje US-17 v pregledu projekta, dopolnjen `AGENTS.md`.
   - Datoteke: `docs/`, `README.md`, `AGENTS.md`
   - Preverjanje: povezave obstajajo.
