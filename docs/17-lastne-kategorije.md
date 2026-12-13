@@ -26,7 +26,7 @@ Pravila: ime 1–100 znakov (obrezano), cilj celo število 1–1440. Tuja, skupn
 - Lastna kategorija ima tehnično kodo `OWN-<uuid>`, ki je uporabnik ne vidi.
 - **Kategorije za uporabnika vedno beri prek `CategoryRepository.findAccessible(owner)`.** Splošna poizvedba vseh aktivnih kategorij je odstranjena, ker bi razkrila tuje kategorije.
 - AI besedilni vnos in kontekstni predlog uporabljata samo skupne kategorije (`findSharedActive()`).
-- Radar na domačem zaslonu še uporablja vzorčne podatke; povezava s cilji je US-17.
+- Doseganje ciljev na domačem zaslonu je opisano v [navodilih za US-17](18-doseganje-ciljev.md).
 
 ## Preverjanje
 
