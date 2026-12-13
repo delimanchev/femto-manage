@@ -1,4 +1,5 @@
 import type { OwnCategory } from '../../../api/categories'
+import { goalPercent } from '../goalProgress'
 
 type CategoryGoalItemProps = {
   category: OwnCategory
@@ -9,7 +10,7 @@ type CategoryGoalItemProps = {
 }
 
 export default function CategoryGoalItem({ category, minutesToday, color, onEdit, onDelete }: CategoryGoalItemProps) {
-  const percent = Math.round(minutesToday / category.dailyGoalMinutes * 100)
+  const percent = goalPercent(minutesToday, category.dailyGoalMinutes)
   return (
     <article className="panel goal" aria-label={category.name}>
       <span className="cat">✳</span>
