@@ -3,6 +3,10 @@
     "playwright": {
       "command": "npx",
       "args": ["-y", "@playwright/mcp@latest"]
+    },
+    "femto": {
+      "command": "node",
+      "args": ["--env-file-if-exists=mcp-server/.env", "mcp-server/dist/index.js"]
     }
   }
 }
