@@ -10,7 +10,7 @@ Načrt: [plan.md](plan.md)
   - Izid: `DailyBalance` s stanji, `GoalRadar`, `GoalProgressList`; odstranjeni `cats` in tip `Category`.
   - Datoteke: `frontend-fm/src/components/home/daily-balance/`, `WorkspaceScreen.tsx`, `types.ts`, `components/README.md`
   - Preverjanje: `npm run lint`, `npm run build`.
-- [ ] **T03 – Playwright testi**
+- [x] **T03 – Playwright testi**
   - Izid: `home-goals.spec.ts` s petimi scenariji iz načrta; pregledani posnetki v svetli in temni temi.
   - Datoteke: `frontend-fm/tests/`
   - Preverjanje: `npm run test:e2e:isolated`.
