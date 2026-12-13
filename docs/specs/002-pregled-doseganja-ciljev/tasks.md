@@ -6,7 +6,7 @@ Načrt: [plan.md](plan.md)
   - Izid: `goalPercent` in `averagePercent`; zaslon ciljev uporablja skupni izračun.
   - Datoteke: `frontend-fm/src/components/goals/goalProgress.ts`, `category-list/CategoryGoalItem.tsx`
   - Preverjanje: `npm run lint`, `npm run build`.
-- [ ] **T02 – Kartica »Ravnovesje dneva« s pravimi podatki**
+- [x] **T02 – Kartica »Ravnovesje dneva« s pravimi podatki**
   - Izid: `DailyBalance` s stanji, `GoalRadar`, `GoalProgressList`; odstranjeni `cats` in tip `Category`.
   - Datoteke: `frontend-fm/src/components/home/daily-balance/`, `WorkspaceScreen.tsx`, `types.ts`, `components/README.md`
   - Preverjanje: `npm run lint`, `npm run build`.

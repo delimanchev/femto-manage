@@ -6,5 +6,3 @@ export type Activity = {
     place: string;
     description: string;
 };
-
-export type Category = [name: string, goalMinutes: number, completedMinutes: number];
