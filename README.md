@@ -72,7 +72,8 @@ Ob prvem zagonu Claude Code vpraša za odobritev projektnega MCP strežnika iz `
 | [`.claude/settings.json`](.claude/settings.json) | dovoljenja (zavrnjen dostop do `.env`, nevarni ukazi), potrditve za workflowe in migracije, hook za ESLint |
 | [`.claude/hooks/lint-changed-file.mjs`](.claude/hooks/lint-changed-file.mjs) | po urejanju `.ts`/`.tsx` zažene ESLint na spremenjeni datoteki |
 | [`.claude/skills/`](.claude/skills/) | skilli `dodaj-api-koncno-tocko`, `pisanje-adr` in `specifikacijski-tok` |
-| [`.mcp.json`](.mcp.json) | Playwright MCP za preverjanje aplikacije v brskalniku |
+| [`.mcp.json`](.mcp.json) | Playwright MCP za preverjanje aplikacije v brskalniku in MCP strežnik `femto` |
+| [`mcp-server/`](mcp-server/README.md) | MCP strežnik FemtoManage za agente (orodja, viri, zagon) |
 | [`docs/specs/`](docs/specs/) | specifikacije funkcionalnosti (`spec.md`, `plan.md`, `tasks.md`) |
 | [`docs/adr/`](docs/adr/) | arhitekturne odločitve |
 
